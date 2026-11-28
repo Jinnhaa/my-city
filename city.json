@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "성수동",
-    "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/sungsu.jpeg",
+    "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/sungsu.jpeg",
     "spots": [
       {
         "id": 1,
@@ -10,7 +10,7 @@
         "category": "카페",
         "description": "베이커리와 커피를 즐기는 공간",
         "address": "서울 성동구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/sungsu.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/sungsu.jpeg"
       },
       {
         "id": 2,
@@ -18,7 +18,7 @@
         "category": "공원",
         "description": "산책하기 좋은 넓은 공원",
         "address": "서울 성동구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/sungsu.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/sungsu.jpeg"
       },
       {
         "id": 3,
@@ -26,14 +26,14 @@
         "category": "복합문화공간",
         "description": "다양한 상점이 모인 공간",
         "address": "서울 성동구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/sungsu.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/sungsu.jpeg"
       }
     ]
   },
   {
     "id": 2,
     "name": "연남동",
-    "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/yeonnam.jpeg",
+    "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/yeonnam.jpeg",
     "spots": [
       {
         "id": 4,
@@ -41,7 +41,7 @@
         "category": "공원",
         "description": "산책하기 좋은 거리",
         "address": "서울 마포구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/yeonnam.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/yeonnam.jpeg"
       },
       {
         "id": 5,
@@ -49,7 +49,7 @@
         "category": "카페",
         "description": "조용히 쉬어가기 좋은 카페",
         "address": "서울 마포구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/yeonnam.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/yeonnam.jpeg"
       },
       {
         "id": 6,
@@ -57,14 +57,14 @@
         "category": "서점",
         "description": "책을 읽으며 쉬는 공간",
         "address": "서울 마포구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/yeonnam.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/yeonnam.jpeg"
       }
     ]
   },
   {
     "id": 3,
     "name": "서촌",
-    "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/seochon.jpeg",
+    "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/seochon.jpeg",
     "spots": [
       {
         "id": 7,
@@ -72,7 +72,7 @@
         "category": "산책",
         "description": "오래된 골목과 작은 상점",
         "address": "서울 종로구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/seochon.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/seochon.jpeg"
       },
       {
         "id": 8,
@@ -80,7 +80,7 @@
         "category": "시장",
         "description": "다양한 먹거리를 만나는 시장",
         "address": "서울 종로구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/seochon.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/seochon.jpeg"
       },
       {
         "id": 9,
@@ -88,7 +88,7 @@
         "category": "카페",
         "description": "골목에 있는 작은 카페",
         "address": "서울 종로구",
-        "img_src": "https://raw.githubusercontent.com/Jinnhaa/myplaces-data/main/images/seochon.jpeg"
+        "img_src": "https://raw.githubusercontent.com/Jinnhaa/my-city/main/images/seochon.jpeg"
       }
     ]
   }
